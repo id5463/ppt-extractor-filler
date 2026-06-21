@@ -1,0 +1,6052 @@
+[
+  {
+    "index": 0,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "湘教版必修第二册",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1196.4896,
+          3639.6889,
+          2233.4479,
+          921.9259
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "湘教版",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "必修第二册",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "第一节  城乡空间结构",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          1986.1344,
+          5324.0778,
+          8727.7323,
+          2238.963
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "第一节  城乡空间结构",
+            "style": {
+              "family": "微软雅黑",
+              "size": 66.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "第1课时",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          8108.1771,
+          7767.95,
+          2605.6896,
+          1453.4444
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "第",
+            "style": {
+              "family": "华文新魏",
+              "size": 32.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "1",
+            "style": {
+              "family": "华文新魏",
+              "size": 32.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "课时",
+            "style": {
+              "family": "华文新魏",
+              "size": 32.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "第二章 城镇和乡村",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          369.8958,
+          4377.113,
+          2867.0687,
+          921.9241
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "第二章 城镇和乡村",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "第一PPT模板网-WWW.1PPT.COM",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          -25.0031,
+          11397.0278,
+          12725.0031,
+          1126.5352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "第一",
+            "style": {
+              "family": "微软雅黑",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "模板网",
+            "style": {
+              "family": "微软雅黑",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "-WWW.1PPT.COM",
+            "style": {
+              "family": "微软雅黑",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          0.0,
+          0.0,
+          12700.0,
+          12700.0
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "程标准",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          2063.75,
+          2129.4778,
+          2487.0833,
+          1662.0704
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "程标准",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 50.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "结合实例，解释城镇和乡村内部的空间结构，说明合理利用城乡空间的意义。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          2491.1542,
+          3532.1148,
+          5656.7375,
+          3277.8926
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "结合实例，解释城镇和乡村内部的空间结构，说明合理利用城乡空间的意义。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "学习目标",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          9661.1104,
+          6822.987,
+          1956.2969,
+          3273.7778
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "学习",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 50.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "目标",
+            "style": {
+              "family": "+mj-ea",
+              "size": 50.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "1.结合图表资料，说出城乡土地利用类型。\n2.结合实例，概括城镇内部的空间结构特征，并解释其成因。\n3.结合图文资料，分析城市空间结构的形成原因。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          977.5521,
+          8202.7111,
+          9146.4531,
+          4092.3148
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "1.",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "结合图表资料，说出城乡土地利用类型。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "2.",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "结合实例，概括城镇内部的空间结构特征，并解释其成因。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "3.",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "结合图文资料，分析城市空间结构的形成原因。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          0.0,
+          5781.3889,
+          12700.0,
+          2026.7222
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "type": "TOC",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "DIRECTORY",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          876.2802,
+          1178.1556,
+          458.6552,
+          4684.8907
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "DIRECTORY",
+            "style": {
+              "family": "Rockwell Extra Bold",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "城乡土地利用",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6207.1896,
+          3943.5463,
+          4839.1885,
+          1533.4056
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城乡土地利用",
+            "style": {
+              "family": "华文新魏",
+              "size": 44.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "城乡空间结构",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6207.1896,
+          5974.763,
+          4839.1885,
+          1533.4074
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城乡空间结构",
+            "style": {
+              "family": "华文新魏",
+              "size": 44.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "城乡区位分析",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6207.1896,
+          8005.9778,
+          4839.1885,
+          1533.4056
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城乡区位分析",
+            "style": {
+              "family": "华文新魏",
+              "size": 44.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "目",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          7696.0448,
+          1434.2296,
+          1063.625,
+          2238.9611
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "目",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 66.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "录",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          8569.1698,
+          1434.2296,
+          1063.625,
+          2238.9611
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "录",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 66.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          696.1677,
+          1089.0593,
+          4654.3594,
+          10521.8815
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "乡村：",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6350.0,
+          3163.587,
+          2381.25,
+          1039.5167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "乡村：",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "通常是指以从事广义农业的人口为主的聚落。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6755.0833,
+          4001.3,
+          5692.2198,
+          2126.0722
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "通常是指以从事广义农业的人口为主的聚落。",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "城镇：",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          5866.074,
+          8567.4019,
+          3147.6271,
+          1039.5167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城镇：",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "通常是指以从事非农业产业活动的人口为主，具有一定规模工商业的居民点。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6271.1594,
+          9469.4481,
+          4972.3375,
+          3104.4426
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "通常是指以从事非农业产业活动的人口为主，具有一定规模工商业的居民点。",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "名",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          7615.6562,
+          1518.7537,
+          904.875,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "名",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "词",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          8330.0312,
+          1518.7537,
+          904.875,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "词",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_6",
+        "text": "概",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          9044.4062,
+          1518.7537,
+          904.876,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "概",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_7",
+        "text": "念",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          9758.7812,
+          1518.7537,
+          904.876,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "念",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": []
+  },
+  {
+    "index": 4,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "城镇空间结构：",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          6350.0,
+          3163.587,
+          4423.776,
+          1039.5167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城镇空间结构：",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "按土地利用可分为居住区、工业区、商业区、市政与公共服务区、交通与仓储区、生态功能区等；按土地利用强度可分为中心区、近郊区、远郊区；按形态可分为核心区、卫星城；按建成时间，可分为老城区、新城区。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6755.0823,
+          4001.3,
+          5410.9062,
+          7017.9259
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "按",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "土地利用",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "可分为居住区、工业区、商业区、市政与公共服务区、交通与仓储区、生态功能区等；按",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "土地利用强度",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "可分为中心区、近郊区、远郊区；按",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "形态",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "可分为核心区、卫星城；按",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "建成时间",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，可分为老城区、新城区。",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "名",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          7615.6562,
+          1518.7537,
+          904.875,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "名",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "词",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          8330.0312,
+          1518.7537,
+          904.875,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "词",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "概",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          9044.4062,
+          1518.7537,
+          904.876,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "概",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "念",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          9758.7812,
+          1518.7537,
+          904.876,
+          1839.1481
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "念",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 54.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": []
+  },
+  {
+    "index": 5,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "1. 读图说一说城市、镇和乡村的景观各有什么特点。\n2. 根据你的观察，描述其空间布局特点。\n3. 从乡村演变成城市，基本动力有哪些？ 在景观和布局上会发生什么样的变化？\n",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          225.5573,
+          4259.2037,
+          5281.7448,
+          9200.4444
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "1. ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "读图说一说城市、镇和乡村的景观各有什么特点。",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "2. ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "根据你的观察，描述其空间布局特点。",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "3. ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "从乡村演变成城市，基本动力有哪些？ 在景观和布局上会发生什么样的变化？",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "e7d195523061f1c0d318120d6aeaf1b6ccceb6ba3da59c0775C5DE19DDDEBC09ED96DBD9900D9848D623ECAD1D4904B78047D0015C22C8BE97228BE8B5BFF08FE7A3AE04126DA07312A96C0F69F9BAB7BD80C4565564AEEC2C5C533DD9183AF9FD21A43FE32BD2EB8FA8A1BD73C843DBB217D569C6F92523D450AB0C0BFF8B5D83D20CE605574F48",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          -370.4167,
+          3339.6296,
+          306.174,
+          1881.4815
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "e7d195523061f1c0d318120d6aeaf1b6ccceb6ba3da59c0775C5DE19DDDEBC09ED96DBD9900D9848D623ECAD1D4904B78047D0015C22C8BE97228BE8B5BFF08FE7A3AE04126DA07312A96C0F69F9BAB7BD80C4565564AEEC2C5C533DD9183AF9FD21A43FE32BD2EB8FA8A1BD73C843DBB217D569C6F92523D450AB0C0BFF8B5D83D20CE605574F48",
+            "style": {
+              "family": "Default",
+              "size": 1.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": " 【思考题】",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          -81.3594,
+          2902.1852,
+          2148.4167,
+          1474.6111
+        ],
+        "rich_details": [
+          {
+            "type": "SPACE",
+            "content": " ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "3D9CAA"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "【思考题】",
+            "style": {
+              "family": "微软雅黑",
+              "size": 28.0,
+              "bold": true,
+              "italic": false,
+              "color": "3D9CAA"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "乡村（江西婺源县江岭村）",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          13.499,
+          17.0481,
+          5.6573,
+          1.2667
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "乡村（江西婺源县江岭村）",
+            "style": {
+              "family": "楷体",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "城市（辽宁大连市）",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1.9937,
+          17.0481,
+          4.6729,
+          1.2667
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城市（辽宁大连市）",
+            "style": {
+              "family": "华文楷体",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "镇（湖北枣阳市吴店镇）",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          8.2521,
+          17.05,
+          4.5521,
+          1.2667
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "镇（湖北枣阳市吴店镇）",
+            "style": {
+              "family": "华文楷体",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_6",
+        "text": "导",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          225.5573,
+          278.6944,
+          1159.2,
+          1968.7815
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "导",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          12.9927,
+          9.6037,
+          5.9052,
+          7.4444
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          1.174,
+          9.5759,
+          5.9052,
+          7.3204
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_2",
+        "geometry": [
+          7.099,
+          9.6204,
+          5.9052,
+          7.3204
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "1. 说一说城市、镇和乡村的景观各有什么特点。\n2. 根据你的观察，描述其空间布局特点。\n3. 从乡村演变成城市，基本动力有哪些？ 在景观和布局上会发生什么样的变化？\n【参考答案】\n1.城市的房屋高大，农村的低矮；城市的道路宽敞而平整，农村的道路狭窄而不平；城市的灯光亮度大，农村的亮度小；城市的公共设施数量和类型多，农村的公共设施数量与类型少……镇介于二者之间。\n3.乡村演变成城市的基本动力有：农业发展是城市化的初始动力，工业化是城市化的根本动力，市场化是城市化的直接动力。\n\n",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          883.7854,
+          1349.3852,
+          11184.3469,
+          11456.1278
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "1. ",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "说一说城市、镇和乡村的景观各有什么特点。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "2. ",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "根据你的观察，描述其空间布局特点。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "3. ",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "从乡村演变成城市，基本动力有哪些？ 在景观和布局上会发生什么样的变化？",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "【",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "00B050"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "参考答案",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "00B050"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "】",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "00B050"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "1.",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "城市的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "房屋",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "高大，农村的低矮；城市的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "道路",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "宽敞而平整，农村的道路狭窄而不平；城市的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "灯光亮度",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "大，农村的亮度小；城市的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "公共设施数量和类型",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "多，农村的公共设施数量与类型少",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "……",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "镇介于二者之间",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "3",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": ".",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡村演变成城市的基本动力有：",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "农业发展",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "是城市化的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "初始动力",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "工业化",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "是城市化的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "根本动力",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "市场化",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "是城市化的",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "直接动力",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "导",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          0.0,
+          -58.7963,
+          1159.2,
+          1968.7815
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "导",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          -0.001,
+          -71.6093,
+          12699.999,
+          12771.6093
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "P",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          6350.0,
+          820.8241,
+          437.8208,
+          968.9259
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "P",
+            "style": {
+              "family": "微软雅黑",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "19558F"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "A",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          6736.6229,
+          820.8241,
+          472.8854,
+          968.9259
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "A",
+            "style": {
+              "family": "微软雅黑",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "19558F"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "R",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          7182.3792,
+          820.8241,
+          452.8479,
+          968.9259
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "R",
+            "style": {
+              "family": "微软雅黑",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "19558F"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "T",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          7600.1562,
+          820.8241,
+          426.1313,
+          968.9259
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "T",
+            "style": {
+              "family": "微软雅黑",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "19558F"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          4.7208,
+          0.0,
+          12700.0,
+          12700.0
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          3492.2521,
+          2539.6685,
+          5715.4958,
+          7620.6611
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "1、乡村、城市的概念？\n2、城镇的特点？\n3、乡村和城镇有什么关系？\n4、城乡土地利用方式有哪些?每种土地利用方式的土地构成、功能\n   体现？\n",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1544.2042,
+          2662.4037,
+          10953.75,
+          8058.0333
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "1",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、乡村、城市的概念？",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "2",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、城镇的特点？",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "3",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、乡",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "村和城镇有什么关系？",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "4",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、城乡土地利用方式有哪些",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "?",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "每种土地利用方式的土地构成、功能",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "SPACE",
+            "content": " ",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "  ",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "体现？",
+            "style": {
+              "family": "Default",
+              "size": 18.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "思",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "思",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": []
+  },
+  {
+    "index": 9,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "一、城乡土地利用",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          5526.1812,
+          4052.3463,
+          5996.5021,
+          1196.9093
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "一、城",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡土地利用",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "城市：人口达到一定规模、主要从事非农业产业活动的居民聚居地。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          851.0708,
+          7444.5111,
+          2335.1677,
+          4274.6741
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城市",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "02305E"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "人口",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "达到一定规模、主要从事",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "非农业产业活动",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的居民",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "聚居",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "地。",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "乡村：主要从事农业生产、人口分布较为分散的地方。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          5253.6844,
+          2992.0167,
+          2192.6302,
+          3453.937
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "乡村",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "02305E"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：主要从事",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "农业生产",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、人口分布较为",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "分散",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的地方。",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "        与乡村相比，城镇具有人口和产业活动密集、生产效率和经济效益比较高、各类建筑聚集、交通运输和信息交流相对发达的特点。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          8444.75,
+          3665.6981,
+          2733.8906,
+          7557.6241
+        ],
+        "rich_details": [
+          {
+            "type": "SPACE",
+            "content": "       ",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": " ",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "与乡村相比，城镇具有",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "人口和产业活动密集",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "生产效率和经济效益比较高",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "各类建筑聚集",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "交通运输和信息交流相对发达",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的特点。",
+            "style": {
+              "family": "思源黑体 CN Regular",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "1、乡村、城市的概念？",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1385.4542,
+          1605.3556,
+          3558.6667,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "1",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、乡村、城市的概念？",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "2、城镇的特点？",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          8236.4479,
+          1725.6056,
+          2596.8646,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "2",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "城镇的特点？",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_6",
+        "text": "展",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "展",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          724.1125,
+          2740.5463,
+          4307.7875,
+          4333.1463
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          3440.3573,
+          7444.5111,
+          4307.7875,
+          4323.3111
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "城镇是乡村的产物，也是乡村的发展，社会生产力的发展促使乡村演变成城市。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          724.1125,
+          6828.5759,
+          11467.2969,
+          991.7241
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城镇是乡村的产物，也是乡村的发展，",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "社会生产力的发展",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "促使",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡村",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "演",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "变成城市",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "。",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "一、城乡土地利用",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          7496.9729,
+          4123.2556,
+          5996.5021,
+          1196.9093
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "一、城",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡土地利用",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "3、乡村和城镇有什么关系？",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1093.575,
+          1911.9796,
+          4199.8677,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "3",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡村和城",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "镇有什么关",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "系？",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "展",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "展",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": []
+  },
+  {
+    "index": 11,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "农业用地",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          5078.6938,
+          3872.9481,
+          705.1615,
+          1196.9093
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "农业用地",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "建设用地",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          4723.1146,
+          5597.9093,
+          807.4208,
+          1310.9
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "建设用地",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 20.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "未利用地",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6339.2396,
+          5930.4093,
+          851.3083,
+          1538.8833
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "未利用地",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "我国土地利用类型",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          8533.4969,
+          9787.0426,
+          3201.2281,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "我国土地利用类型",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "农业用地：指直接用于农业生产的土地，包括耕地、林地、草地、农田水利用地、养殖水面等；",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          560.4854,
+          4036.8907,
+          3764.0969,
+          3727.5167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "农业用地",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：指直接用于",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "农业生产",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的土地，包括耕地、林地、草地、农田水利用地、养殖水面等；",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "未利用地：指农用地和建设用地以外的土地；",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          564.0281,
+          9016.8315,
+          3670.9885,
+          1949.2519
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "未利用地",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：指农用地和建设用地以外的土地；",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_6",
+        "text": "建设用地：指建造建筑物、构筑物的土地，包括城乡住宅和公共设施用地、工矿用地、交通水利设施用地、旅游用地、军事设施用地等；",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          4712.2625,
+          4143.9093,
+          3172.5021,
+          6394.913
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "建设用地",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：指",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "建造建筑物、构筑物",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的土地，包括城乡住宅和公共设施用地、工矿用地、交通水利设施用地、旅游用地、军事设施用地等；",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_7",
+        "text": "一、城乡土地利用",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6843.174,
+          4959.6759,
+          5996.5021,
+          1196.9093
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "一、城",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡土地利用",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_8",
+        "text": "4、城乡土地利用方式有哪些?每种土地利用方式的土地构成、功能体现？",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          937.8188,
+          2073.6111,
+          10630.8375,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "4",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、城乡土地利用方式有哪些",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "?",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "每种土地利用方式的土地构成、功",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "能体",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "现？",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_9",
+        "text": "展",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "展",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          8222.4167,
+          807.4852,
+          583.8833,
+          1038.0148
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          7504.5552,
+          932.1778,
+          489.101,
+          869.513
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "城镇土地利用：",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1136.6635,
+          3710.8333,
+          3201.2281,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城镇土地利用：",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "是指城镇中工业、交通、商业、文教、卫生、居住、绿化等建设用地（土地利用方式）的状况，反映的是城镇布局形态和空间功能（功能体现）差异。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1136.6646,
+          4687.0519,
+          3671.7396,
+          6394.913
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "是指城镇中",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "工业、交通、商业、文教、卫生、居住、绿化",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "等",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "建设用",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "地",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "（土地利用方式）",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "状况，反映的是",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "城镇布局形态",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "和",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "空间功",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "能（功能体现）",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "差",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "异。",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "天津市",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          5578.6615,
+          10950.7074,
+          2786.3812,
+          721.3519
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "天津市",
+            "style": {
+              "family": "华文新魏",
+              "size": 16.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "一、城乡土地利用",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          7212.4302,
+          4405.3259,
+          5996.5021,
+          1196.9093
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "一、城",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡土地利用",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "4、城乡土地利用方式有哪些?每种土地利用方式的土地构成、功能体现？",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1032.8292,
+          2590.2037,
+          10630.8375,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "4",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、城乡土地利用方式有哪些",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "?",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "每种土地利用方式的土地构成、功",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "能体",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "现？",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "展",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "展",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          5616.0896,
+          4421.6352,
+          6571.8656,
+          6529.0722
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "type": "SECTION",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "一、城乡土地利用",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6979.1771,
+          4604.4667,
+          5996.5021,
+          1196.9093
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "一、城",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡土地利用",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 36.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "乡村土地利用：",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          930.3875,
+          3781.1685,
+          3201.2281,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "乡村土地利用：",
+            "style": {
+              "family": "思源黑体 CN Heavy",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "反映农业生产布局、农村居民点以及相关设施的分布状况。在乡村土地利用构成中，耕地、园地、林地、草地、水域占较大比重，居民点及工矿用地相对分散。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          827.9469,
+          4636.1037,
+          4447.5969,
+          5505.7815
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "反映",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "农业生产布局、农村居民点",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "以及",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "相关设施",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的分布状况。在乡村土地利用构成中，",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "耕地、园地、林地、草地、水域",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "占较大比重，",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "居民点及工矿用地",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "相对分散。",
+            "style": {
+              "family": "华文新魏",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "我国川西平原某村落景观",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          5584.2604,
+          10698.5648,
+          2965.2865,
+          721.3519
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "我国川西平原某村落景观",
+            "style": {
+              "family": "华文新魏",
+              "size": 16.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_4",
+        "text": "4、城乡土地利用方式有哪些?每种土地利用方式的土地构成、功能体现？",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1032.8292,
+          2757.3074,
+          10630.8375,
+          854.9352
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "4",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、城乡土地利用方式有哪些",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "?",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "每种土地利用方式的土地构成、功",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "能体",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "现？",
+            "style": {
+              "family": "Default",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_5",
+        "text": "展",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "展",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          5584.2615,
+          3847.2722,
+          6828.8396,
+          6822.7685
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "课堂探究",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          5318.125,
+          719.9481,
+          2063.75,
+          1082.9167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "课堂探究",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 32.0,
+              "bold": true,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "1. 一般而言，乡村与城镇所占比重最大的土地利用类型各是什么？说出其原因。",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6349.9979,
+          1802.8648,
+          5829.8677,
+          1479.8704
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "1. ",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "一般而言，乡村与城镇所占比重最大的土地利用类型各是什么？说出其原因",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "一般而言，乡村与城镇所占比重最大的土地利用类型各是耕地和居住用地，因为乡村的人口数量少，主要从事农业生产活动，城镇的人口已达到一定规模，居住用地承担其最基本的职能，是分布最广泛的土地利用方式。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6519.2344,
+          3282.7352,
+          5596.0417,
+          3505.2333
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "一般而言，",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡村",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "与",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "城镇",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "所占比重最大的土地利用类型各是",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "耕地",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "和",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "居住用地",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，因为",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "乡村的人口数量少",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，主要",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "从事农业生产活动",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，城镇的",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "人口已达",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "到一定",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "规模",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "居住用地",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "承担其",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "最基本",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "的",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "职能",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，是分布最广泛的土地利用方式。",
+            "style": {
+              "family": "华文新魏",
+              "size": 18.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "议",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "议",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          -0.001,
+          -71.6093,
+          12699.999,
+          12771.6093
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          8392.625,
+          8395.8241,
+          3664.5125,
+          3906.4019
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_2",
+        "geometry": [
+          4745.924,
+          8472.2204,
+          3627.7771,
+          3831.037
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_3",
+        "geometry": [
+          4494.7417,
+          4650.0537,
+          771.3896,
+          3060.6537
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_4",
+        "geometry": [
+          1511.226,
+          707.4093,
+          3553.3021,
+          3812.4907
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_5",
+        "geometry": [
+          494.0708,
+          4498.5778,
+          3518.9583,
+          3832.113
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_6",
+        "geometry": [
+          600.8031,
+          8589.763,
+          4003.4698,
+          3770.1833
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "课堂探究",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          5318.125,
+          719.9481,
+          2063.75,
+          1082.9167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "课堂探究",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 32.0,
+              "bold": true,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "议",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "议",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "2. 在城镇中，商业用地的空间分布有什么特点？",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          6350.0,
+          2367.7685,
+          5829.8677,
+          795.9222
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "2",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": ". ",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "在城镇中，商业用地的空间分布有什么特点",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "？",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "商业用地一般分布在市中心、交通干线两侧或街角路口，呈点状或条状。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6568.2281,
+          4372.8926,
+          5323.5906,
+          1538.8833
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "商业用地一般分布在",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "市中心",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "、",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "交通干线两侧或街角路口",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "，",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "呈点状或条状",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          -0.001,
+          -71.6093,
+          12699.999,
+          12771.6093
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          8392.625,
+          8395.8241,
+          3664.5125,
+          3906.4019
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_2",
+        "geometry": [
+          4745.924,
+          8472.2204,
+          3627.7771,
+          3831.037
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_3",
+        "geometry": [
+          4494.7417,
+          4650.0537,
+          771.3896,
+          3060.6537
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_4",
+        "geometry": [
+          1511.226,
+          707.4093,
+          3553.3021,
+          3812.4907
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_5",
+        "geometry": [
+          494.0708,
+          4498.5778,
+          3518.9583,
+          3832.113
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_6",
+        "geometry": [
+          600.8031,
+          8589.763,
+          4003.4698,
+          3770.1833
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "type": "CONTENT_LIST",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "课堂探究",
+        "structure": {
+          "rank": 1
+        },
+        "geometry": [
+          5318.125,
+          719.9481,
+          2063.75,
+          1082.9167
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "课堂探究",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 32.0,
+              "bold": true,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "议",
+        "structure": {
+          "rank": 2
+        },
+        "geometry": [
+          1.2031,
+          163.0278,
+          1384.251,
+          2111.8537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "议",
+            "style": {
+              "family": "微软雅黑",
+              "size": 48.0,
+              "bold": true,
+              "italic": false,
+              "color": "FF0000"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "3. 想一想，城镇内部不同土地利用方式的形成原因有哪些？试举例说明。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6379.7656,
+          2122.8333,
+          5829.8677,
+          1479.8704
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "3",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": ". ",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "想一想，城镇内部不同土地利用方式的形成原因有哪些？试举例说明。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 20.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_3",
+        "text": "城镇内部不同土地利用方式的形成和自然因素、经济因素、社会因素、历史因素、行政因素有关。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6538.4625,
+          3766.5833,
+          5340.1198,
+          2838.3833
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "城镇内部不同土地利用方式的形成和",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "自然因素、经济因素、社会因素、历史因素、行政因素",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "FF0000"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "有关。",
+            "style": {
+              "family": "思源黑体 CN Normal",
+              "size": 24.0,
+              "bold": false,
+              "italic": false,
+              "color": "002060"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          -0.001,
+          -71.6093,
+          12699.999,
+          12771.6093
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_1",
+        "geometry": [
+          8392.625,
+          8395.8241,
+          3664.5125,
+          3906.4019
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_2",
+        "geometry": [
+          4745.924,
+          8472.2204,
+          3627.7771,
+          3831.037
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_3",
+        "geometry": [
+          4494.7417,
+          4650.0537,
+          771.3896,
+          3060.6537
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_4",
+        "geometry": [
+          1511.226,
+          707.4093,
+          3553.3021,
+          3812.4907
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_5",
+        "geometry": [
+          494.0708,
+          4498.5778,
+          3518.9583,
+          3832.113
+        ],
+        "is_placeholder": false
+      },
+      {
+        "id": "img_6",
+        "geometry": [
+          600.8031,
+          8589.763,
+          4003.4698,
+          3770.1833
+        ],
+        "is_placeholder": false
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "type": "ENDING",
+    "text_elements": [
+      {
+        "id": "txt_0",
+        "text": "PPT模板：       www.1ppt.com/moban/                    行业PPT模板：www.1ppt.com/hangye/ \n节日PPT模板：www.1ppt.com/jieri/                          PPT素材：       www.1ppt.com/sucai/\nPPT背景图片：www.1ppt.com/beijing/                     PPT图表：       www.1ppt.com/tubiao/      \n优秀PPT下载：www.1ppt.com/xiazai/                       PPT教程：       www.1ppt.com/powerpoint/      \nWord模板：    www.1ppt.com/word/                        Excel模板：     www.1ppt.com/excel/  \n个人简历：      www.1ppt.com/jianli/                         PPT课件：       www.1ppt.com/kejian/ \n手抄报：          www.1ppt.com/shouchaobao/          试题下载：      www.1ppt.com/shiti/  \n教案下载：      www.1ppt.com/jiaoan/                       字体下载：      www.1ppt.com/ziti/              ",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          1316.899,
+          8133.5944,
+          10066.2042,
+          4000.4444
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "模",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "板：       ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/moban",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "     ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "               ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "行业",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "模板：",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/hangye/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": " ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "节日",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "模板：",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/jieri/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "          ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "                PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "素",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "材：       ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/sucai",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "背景图片：",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/beijing/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "     ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "                PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "图",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "表：       ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/tubiao",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "优秀",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "下载：",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/xiazai/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "                 PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "教程",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：       ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/powerpoint",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "Word",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "模板：    ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/word",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "                  Excel",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "模板：     ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/excel",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "  ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "个人简历",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/jianli/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "                         PPT",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "课",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "件：       ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/kejian",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": " ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "手抄报",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "：          ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/shouchaobao/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "          ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "试",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "题",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "下载：      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/shiti/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "  ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "教案下载：      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/jiaoan/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "                       ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "字体下载：      ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "www.1ppt.com/ziti/",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          },
+          {
+            "type": "SPACE",
+            "content": "              ",
+            "style": {
+              "family": "微软雅黑",
+              "size": 16.0,
+              "bold": false,
+              "italic": false,
+              "color": "EEECE1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_1",
+        "text": "可以在下列情况使用\n个人学习、研究。\n拷贝模板中的内容用于其它幻灯片母版中使用。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          550.425,
+          5735.8296,
+          5699.5656,
+          2214.3537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "可以在下列情况使用",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "个",
+            "style": {
+              "family": "微软雅黑",
+              "size": 14.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "TEXT",
+            "content": "人学习、研究。",
+            "style": {
+              "family": "微软雅黑",
+              "size": 14.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "拷贝模板中的内容用于其它幻灯片母版中使用。",
+            "style": {
+              "family": "微软雅黑",
+              "size": 14.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      },
+      {
+        "id": "txt_2",
+        "text": "不可以在以下情况使用\n任何形式的在线付费下载。\n刻录光碟销售。",
+        "structure": {
+          "rank": 3
+        },
+        "geometry": [
+          6350.0,
+          5735.8296,
+          5699.5667,
+          2214.3537
+        ],
+        "rich_details": [
+          {
+            "type": "TEXT",
+            "content": "不可以在以下情况使用",
+            "style": {
+              "family": "微软雅黑",
+              "size": 24.0,
+              "bold": true,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "任何形式的在线付费下载。",
+            "style": {
+              "family": "微软雅黑",
+              "size": 14.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          },
+          {
+            "type": "NEWLINE",
+            "content": "\n"
+          },
+          {
+            "type": "TEXT",
+            "content": "刻录光碟销售。",
+            "style": {
+              "family": "微软雅黑",
+              "size": 14.0,
+              "bold": false,
+              "italic": false,
+              "color": "Auto"
+            }
+          }
+        ]
+      }
+    ],
+    "visual_elements": [
+      {
+        "id": "img_0",
+        "geometry": [
+          2239.0365,
+          659.7185,
+          8221.926,
+          4356.8056
+        ],
+        "is_placeholder": false
+      }
+    ]
+  }
+]
